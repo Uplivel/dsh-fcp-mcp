@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Final Cut Pro MCP bridge",
+    "description": "Connects a local FCPXML MCP server so the agent can inspect libraries, validate and edit timeline XML, generate edits, preview media, and push results into Final Cut Pro Creator Studio."
+  }
+}

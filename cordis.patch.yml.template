@@ -1,0 +1,22 @@
+- insert:
+    - id: fcp-mcp
+      name: '@deepseek-ai/dsh-mcp-manager/server'
+      config:
+        serverName: fcp
+        transport: stdio
+        command: '{{ROOT}}/.venv/bin/fcp-mcp-server'
+        args: []
+        cwd: '{{ROOT}}'
+        env:
+          PATH: '{{ROOT}}/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/opt/homebrew/bin'
+          HOME: '{{HOME}}'
+          FCP_PROJECTS_DIR: '{{PROJECTS_DIR}}'
+          FCPXML_DTD_DIR: '/Applications/Final Cut Pro Creator Studio.app/Contents/Frameworks/Interchange.framework/Versions/A/Resources'
+          FCP_WATCH_DIR: '{{ROOT}}/exports'
+          FCP_MCP_INDEX: '{{ROOT}}/cache/index.db'
+          FCP_MCP_JOURNAL: '{{ROOT}}/journal'
+          FCP_MCP_AUTOPUSH: '0'
+          PYTHONUNBUFFERED: '1'
+          PYTHONUTF8: '1'
+        startupTimeoutMs: 60000
+        toolCallTimeoutMs: 180000

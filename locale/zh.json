@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Final Cut Pro MCP 桥接",
+    "description": "连接本机 FCPXML MCP 服务器，让智能体可以查看资料库、校验与编辑时间线 XML、生成剪辑、预览媒体，并把结果推送到 Final Cut Pro Creator Studio。"
+  }
+}

@@ -1,0 +1,13 @@
+.venv/
+.python-runtime/
+bin/
+cordis.patch.yml
+cache/
+journal/
+exports/
+generated/
+test-artifacts/
+install.log
+__pycache__/
+*.pyc
+.DS_Store
